@@ -1,6 +1,10 @@
 {
   "name": "plain-voice",
-  "owner": { "name": "Mike Marian", "url": "https://mikemarian.com" },
+  "description": "Draft and edit prose without the patterns that make it read as AI-written.",
+  "owner": {
+    "name": "Mike Marian",
+    "url": "https://mikemarian.com"
+  },
   "plugins": [
     {
       "name": "plain-voice",
