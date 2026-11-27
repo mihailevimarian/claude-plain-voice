@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.json.bak
+client_secret*.json
+credentials*
+token*
+!.claude-plugin/*.json

@@ -1,0 +1,7 @@
+{
+  "name": "plain-voice",
+  "description": "Draft and edit prose without the patterns that make it read as AI-written, and learn the writer's voice from their edits.",
+  "version": "0.1.0",
+  "author": { "name": "Mike Marian", "url": "https://mikemarian.com" },
+  "license": "MIT"
+}

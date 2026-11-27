@@ -1,0 +1,25 @@
+# level	regex (case-insensitive)	reason
+# block: the linter exits 1. warn: printed for a judgment call. Add your own lines; tabs separate fields.
+block	\bdelv(e|es|ed|ing)\b	AI word
+block	\bcrucial(ly)?\b	AI word; almost nothing is crucial
+block	\bpivotal\b	AI word
+block	\btapestr(y|ies)\b	AI word
+block	\brobust(ly|ness)?\b	corporate AI word
+block	\bseamless(ly)?\b	corporate AI word
+block	\brealms?\b	corporate AI word
+block	here[’']?s the thing	say the thing
+block	hope this helps	cut it
+block	after careful consideration	cut it
+block	(provide|give|share) a quick update	just give the update
+block	\b(quietly|actually|quite)\b	banned adverb
+block	\bin the room\b	banned phrase
+block	—	no em dashes
+warn	\bmost people\b	lazy generalization; name who
+warn	\b(really|truly|simply|deeply|incredibly|genuinely|literally|fundamentally|ultimately|essentially|basically|undeniably)\b	padding adverb; cut unless it carries meaning
+warn	\b(it|this|that)[’']?s not\b[^.?!\n]{1,80}[,;:]\s*(it|this|that)[’']?s\b	"it's not X, it's Y"
+warn	\b(isn[’']?t|is not|wasn[’']?t|was not)\b[^.?!\n]{1,80}\.\s+(it|this|that)[’']?s\b	"This isn't X. It's Y." mirrored pair
+warn	\bnot (just|only|merely)\b[^.?!\n]{1,80}\b(but|it[’']?s)\b	"not just X but Y"
+warn	\w,\s+not\s+(a|an|the)?\s*\w+[.!?]	"X, not Y" contrast
+warn	\blet me (explain|be clear)\b|\bhere is where\b|\bhere[’']?s where\b	meta-narration
+warn	(^|[.!?]\s+)(the short version|bottom line|in short|the kicker|the catch|the upshot|why it matters|the takeaway|translation)\s*:	label-colon lead-in
+warn	,\s+which (is why|turns out|means that)\b	justifying tail
